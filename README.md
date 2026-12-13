@@ -170,7 +170,7 @@ https://favourdumkwu.com
 https://favourdumkwu.com/data/dashboards
 
 **💻 Software Engineering:**
-https://favourdumkwu.com/software/projects
+https://www.favourdumkwu.com/softwareproject
 
 ---
 <h2 align="center"><strong>What I Care About</strong></h2>
