@@ -2,8 +2,8 @@
   <h1>Hey, I'm Favour 👋</h1>
 
   <p>
-    <strong>Technology Lead</strong> • <strong>Data Engineer</strong> • <strong>Software Engineer</strong><br>
-    <em>Building scalable data, software, and technology systems</em>
+   <strong>Technology Lead</strong> • <strong>Software & Data Engineer</strong> • <strong>AI Engineer</strong><br>
+    <em>Building scalable data, software, cloud, and AI-powered systems</em>
   </p>
 
   <p>
@@ -16,13 +16,15 @@
 ---
 <h2 align="center"><strong>About Me</strong></h2>
 
-I'm a **Technology Lead and Data Professional** with 9 years of experience building data-driven systems, analytics platforms, backend services, and internal technology solutions.
+I'm a **Technology Lead, Software Engineer, and Data Professional** with 9 years of experience building data-driven systems, analytics platforms, backend services, and enterprise technology solutions.
 
-I work across the intersection of **data engineering, software engineering, analytics, cloud infrastructure, and AI** turning complex operational requirements into scalable, automated, and reliable systems.
+I work across the intersection of **software engineering, data engineering, artificial intelligence, analytics, and cloud infrastructure**, turning complex operational requirements into scalable, automated, and intelligent systems.
 
-My work has involved processing millions of records, designing ETL pipelines, building enterprise dashboards, developing internal platforms, implementing data quality frameworks, and delivering technology solutions that support real-world programs and business decisions.
+My work spans processing millions of records, designing ETL pipelines, building enterprise dashboards, developing internal platforms, implementing data quality frameworks, and integrating AI into applications and business workflows.
 
-I care about more than getting software to work. I focus on **architecture, data quality, observability, maintainability, performance, and measurable business impact.**
+I'm particularly interested in **AI engineering, large language models (LLMs), intelligent automation, machine learning, and AI-powered applications** that improve how people interact with technology and make decisions.
+
+I care about more than getting software to work. I focus on **architecture, data quality, observability, maintainability, performance, security, and measurable business impact.**
 
 ---
 <h2 align="center"><strong>What I Build</strong></h2>
@@ -47,6 +49,19 @@ I care about more than getting software to work. I focus on **architecture, data
 * Full-stack applications with modern TypeScript architectures
 
 **TypeScript · JavaScript · Node.js · Express · FastAPI · Next.js · React · Python**
+
+### AI Engineering & Intelligent Systems
+
+* AI-powered applications and intelligent assistants
+* Large Language Model (LLM) integration and orchestration
+* Multi-provider LLM architectures and model fallback systems
+* Retrieval-Augmented Generation (RAG) and AI knowledge systems
+* AI agents, tool calling, and workflow automation
+* Prompt engineering and context management
+* Local LLM deployment and inference
+* Machine learning integration into production applications
+
+**Python · OpenAI · Gemini · Ollama · LLMs · RAG · AI Agents · LangChain**
 
 ### Cloud & Infrastructure
 
@@ -133,6 +148,10 @@ I've worked across the full data lifecycle, from **data collection and ingestion
     <td><strong>AI & ML</strong></td>
     <td>Scikit-learn · TensorFlow · Machine Learning · NLP · Predictive Analytics · MLOps</td>
   </tr>
+  <tr>
+    <td><strong>AI Engineering</strong></td>
+    <td>LLMs · OpenAI API · Google Gemini · Ollama · AI Agents · Tool Calling · Prompt Engineering · Model Orchestration</td>
+</tr>
 </table>
 
 </div>
@@ -164,6 +183,8 @@ Observability     → Systems that explain themselves
 Architecture      → Maintainable systems built with intention
 Performance       → Efficient processing and responsive applications
 Impact            → Technology that solves measurable problems
+Intelligence      → AI-powered systems that augment human capabilities
+Innovation        → Applying emerging technologies to real-world problems
 ```
 
 ---
